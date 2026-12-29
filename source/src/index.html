@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>军事博物馆 360 · Military Museum 360</title>
+<meta name="claude:search" content="A Chinese and English 3D museum encyclopedia of military aircraft, ships, vehicles and satellites, with country pages. Each item has a moving 3D model with a person for scale, captions, facts and a quiz. Phone-first, family friendly and neutral.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2f5d50">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="军事馆360">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body data-lang="both">
+<header id="top"><a class="brand" href="#home">🏛️ 军事馆 360</a><a class="info" href="#about" aria-label="About">ℹ️</a>
+<div id="langs" role="group" aria-label="Language"><button type="button" data-l="zh">中</button><button type="button" data-l="both">中+EN</button><button type="button" data-l="en">EN</button></div></header>
+<main id="view"><p class="note pad">Loading 加载中…</p></main>
+<nav id="nav"><a href="#home" data-t="home"><i>🏛️</i><b><span class="zh">首页</span><span class="en">Home</span></b></a><a href="#list" data-t="list"><i>🔎</i><b><span class="zh">展品</span><span class="en">Exhibits</span></b></a><a href="#countries" data-t="countries"><i>🌏</i><b><span class="zh">国家</span><span class="en">Countries</span></b></a><a href="#time" data-t="time"><i>🕰️</i><b><span class="zh">时间线</span><span class="en">Timeline</span></b></a><a href="#quiz" data-t="quiz"><i>❓</i><b><span class="zh">测验</span><span class="en">Quiz</span></b></a></nav>
+<div id="modal" hidden><div class="sheet" role="dialog" aria-modal="true"><div class="mh"><h2 id="mtitle"></h2><button type="button" id="mclose" aria-label="Close">✕</button></div><div id="mtabs"></div><div id="mbody"></div></div></div>
+<script src="lib/three.min.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/land.js"></script>
+<script src="js/countries.js"></script>
+<script src="js/mil.js"></script>
+<script src="js/families.js"></script>
+<script src="js/i-transport.js"></script>
+<script src="js/i-batch1.js"></script>
+<script src="js/spec.js"></script>
+<script src="js/i-fighters.js"></script>
+<script src="js/i-transport2.js"></script>
+<script src="js/i-heli.js"></script>
+<script src="js/i-drones.js"></script>
+<script src="js/i-ground1.js"></script>
+<script src="js/i-ground2.js"></script>
+<script src="js/i-sea.js"></script>
+<script src="js/i-historic.js"></script>
+<script src="js/app.js"></script>
+<script>
+(function(){var nav=document.querySelector('nav');if(!nav)return;
+function fix(){nav.style.paddingBottom='';var lift=0;
+nav.querySelectorAll('a,button').forEach(function(l){var b=l.getBoundingClientRect();
+[[b.left+b.width/2,b.top+b.height/2],[b.left+6,b.top+6],[b.right-6,b.top+6]].forEach(function(pt){
+var el=document.elementFromPoint(pt[0],pt[1]);
+if(el&&!nav.contains(el)&&el!==document.body&&el!==document.documentElement){if(el.closest('#modal,#simbox.fs'))return;var o=el.getBoundingClientRect();
+if(o.height<window.innerHeight*0.5){lift=Math.max(lift,window.innerHeight-o.top+8);}}});});
+lift=Math.min(lift,180);if(lift){nav.style.paddingBottom='calc('+lift+'px + env(safe-area-inset-bottom))';}document.body.style.paddingBottom=(nav.offsetHeight+16)+'px';}
+window.addEventListener('load',fix);window.addEventListener('resize',fix);
+[600,1500,3000,6000].forEach(function(t){setTimeout(fix,t);});})();
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude|anthropic/i.test(location.hostname)){
+window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
+</script>
+</body>
+</html>

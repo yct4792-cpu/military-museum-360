@@ -1,0 +1,5 @@
+{
+  "name": "3d-encyclopedia",
+  "private": true,
+  "devDependencies": { "playwright": "1.49.1", "@sparticuz/chromium": "131.0.0" }
+}
