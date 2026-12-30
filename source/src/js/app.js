@@ -10,7 +10,7 @@
     ['transport', '✈️', '运输机|Transport aircraft'], ['fighter', '🛩️', '战斗机与教练机|Fighters & trainers'], ['heli', '🚁', '直升机|Helicopters'],
     ['drone', '🛸', '无人机|Drones'], ['tank', '🛡️', '坦克|Tanks'], ['armour', '🚙', '装甲车|Armoured vehicles'], ['truck', '🚚', '卡车与工程车|Trucks & engineering'],
     ['ship', '🚢', '舰船|Ships'], ['sub', '🌊', '潜艇|Submarines'], ['air-def', '📡', '雷达与防空|Radar & air defence'], ['artillery', '🎯', '火炮|Artillery'],
-    ['sat', '🛰️', '卫星|Satellites'], ['historic', '🏛️', '历史藏品|Historic pieces']
+    ['sat', '🛰️', '卫星|Satellites'], ['missile', '🚀', '导弹与火箭（展品）|Missiles & rockets (displays)'], ['bomb', '💣', '炸弹展品|Bombs on display'], ['smallarms', '🗡️', '历史枪炮（展品）|Historic guns (displays)'], ['historic', '🏛️', '历史藏品|Historic pieces']
   ];
   var roomById = {};
   ROOMS.forEach(function (r) { roomById[r[0]] = r; });
@@ -147,7 +147,7 @@
       '<section><h2>' + B('这是什么|What it is') + '</h2><p>' + B(it.what) + '</p></section>' +
       '<section><h2>' + B('用途|Role') + '</h2><p>' + B(it.how) + '</p><h3>' + B('3D 演示步骤|In the 3D view') + '</h3><ol class="how">' + it.steps.map(function (s, k) { return '<li data-i="' + k + '">' + B(s.c) + '</li>'; }).join('') + '</ol></section>' +
       '<section><h2>' + B('关键数字|Key numbers') + (it.ver ? ' <small>(' + esc(it.ver) + ')</small>' : '') + '</h2><dl class="nums">' + it.nums.map(function (n) { return '<div><dt>' + B(n[0]) + '</dt><dd>' + B(n[1]) + '</dd></div>'; }).join('') + '</dl><p class="note">' + B('公开资料中的大约数字，不同型号和载重会不同，未逐条核对。|Approximate public figures. Versions and loads differ; not checked one by one.') + '</p></section>' +
-      (it.users && it.users.length ? '<section><h2>' + B('使用国家（部分）|Used by (some countries)') + '</h2><div class="chips wrap">' + it.users.map(function (c) { var C = (window.COUNTRIES || {})[c]; var XN = { be: '比利时|Belgium', dk: '丹麦|Denmark', dz: '阿尔及利亚|Algeria', ee: '爱沙尼亚|Estonia', gr: '希腊|Greece', pt: '葡萄牙|Portugal', ro: '罗马尼亚|Romania', za: '南非|South Africa' }; return C ? '<a class="chip" href="#c-' + c + '">' + C.f + ' ' + B(C.n) + '</a>' : '<span class="chip">' + (XN[c] ? B(XN[c]) : esc(c.toUpperCase())) + '</span>'; }).join('') + '</div><p class="note">' + B('名单只列出部分使用国，并可能已有变动。|Only some users are listed, and fleets change.') + '</p></section>' : '') +
+      (it.users && it.users.length ? '<section><h2>' + B('使用国家（部分）|Used by (some countries)') + '</h2><div class="chips wrap">' + it.users.map(function (c) { var C = (window.COUNTRIES || {})[c]; var XN = { at: '奥地利|Austria', be: '比利时|Belgium', dk: '丹麦|Denmark', dz: '阿尔及利亚|Algeria', ee: '爱沙尼亚|Estonia', gr: '希腊|Greece', pt: '葡萄牙|Portugal', ro: '罗马尼亚|Romania', za: '南非|South Africa' }; return C ? '<a class="chip" href="#c-' + c + '">' + C.f + ' ' + B(C.n) + '</a>' : '<span class="chip">' + (XN[c] ? B(XN[c]) : esc(c.toUpperCase())) + '</span>'; }).join('') + '</div><p class="note">' + B('名单只列出部分使用国，并可能已有变动。|Only some users are listed, and fleets change.') + '</p></section>' : '') +
       (it.year ? '<section><h2>' + B('历史|History') + '</h2><p><b>' + it.year + '</b> · ' + B(it.place[0]) + '</p><p>' + B(it.hist) + '</p></section>' : '') +
       '<section><h2>' + B('趣味知识|Fun facts') + '</h2><ul>' + it.facts.map(function (f) { return '<li>' + B(f) + '</li>'; }).join('') + '</ul></section>' +
       '<section class="safe"><h2>ℹ️ ' + B('说明|Good to know') + '</h2><p>' + B(it.note || '3D 模型是简化的示意图，只画外形和大小，不是精确复制，也没有任何国家的标志。|The 3D model is a simplified illustration of the outside shape and size. It is not an exact copy and carries no national markings.') + '</p></section>' +
@@ -294,6 +294,7 @@
       li('运输机的内部视图（座椅、货盘）是一般性的示意，不是某一架飞机的真实布置。|Transport inside views (seats, pallets) are general illustrations, not the real layout of any one aircraft.') +
       li('动画中的速度、高度、时间都经过加快或简化；云、尘土、航迹、信号波纹都是示意。声音由浏览器合成。|Speeds, heights and times in the animations are sped up or simplified; clouds, dust, wakes and signal rings are drawn to illustrate. Sounds are made by the browser.') +
       li('架桥车、装甲抢救车和补给舰是通用外形，不对应某一款具体型号；“仁慈”号医院船没有画红十字标志；“胜利”号的航行画面、发射箱升起和雷达旋转都只是外观示意。|The bridge-layer, recovery vehicle and replenishment ship are general shapes, not one exact model; USNS Mercy is drawn without its red cross; HMS Victory sailing, launcher boxes rising and radars turning are outside-only illustrations.') +
+      li('导弹、炸弹和枪炮展厅里的展品都是博物馆中的静态外形，只比较大小，不展示内部、发射、射击、爆炸或任何使用方法；原子弹只展示博物馆外壳复制品的大小。|Pieces in the missile, bomb and gun rooms are still museum displays shown only for outside shape and size, with no inside, launching, firing, explosion or use; the atomic bombs are shown only as the size of museum casing replicas.') +
       li('旁边的人约 1.75 米高，用来显示大小，是一个没有面孔的简单人形。|The person beside each model is about 1.75 m tall to show scale, a simple figure with no face.') + '</ul></section>' +
       '<section><h2>' + B('哪些内容没有核对|What was not checked') + '</h2><ul>' +
       li('展品的尺寸、速度、年份、地点、使用国家和趣味知识来自一般公开知识，没有逐条对照资料来源，可能已经过时。|Exhibit sizes, speeds, years, places, user countries and fun facts come from general public knowledge, were not checked source by source, and may be out of date.') +

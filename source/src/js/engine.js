@@ -137,6 +137,7 @@
       fan: function () { var n = noise('lowpass', 700), h = osc('sine', 100); return function (k) { ramp(n.g.gain, k * 0.75); ramp(n.f.frequency, 300 + k * 1100); ramp(h.g.gain, k * 0.04); }; },
       air: function () { var n = noise('bandpass', 1400, 0.5); return function (k) { ramp(n.g.gain, k * 0.8); ramp(n.f.frequency, 800 + k * 1400); }; },
       motor: function () { var a = osc('sawtooth', 90, 700), n = noise('bandpass', 1200, 0.8); return function (k) { ramp(a.g.gain, k * 0.09); ramp(a.o.frequency, 60 + k * 190); ramp(n.g.gain, k * 0.25); }; },
+      hall: function () { var n = noise('lowpass', 260), a = osc('sine', 110); return function (k) { ramp(n.g.gain, 0.05 + k * 0.08); ramp(a.g.gain, k * 0.012); }; },
       hum: function () { var a = osc('sine', 100), b = osc('sine', 200), c = osc('sine', 300); return function (k) { ramp(a.g.gain, k * 0.13); ramp(b.g.gain, k * 0.05); ramp(c.g.gain, k * 0.02); }; },
       water: function () { var n = noise('bandpass', 600, 0.6); return function (k) { ramp(n.g.gain, k * 0.7); if (Math.random() < k * 0.18) blip(300 + Math.random() * 500, 900, 0.06, 0.05); }; },
       boil: function () { var n = noise('lowpass', 500); return function (k) { ramp(n.g.gain, k * 0.55); if (Math.random() < k * 0.55) blip(140 + Math.random() * 260, 520, 0.05, 0.09 * k); }; },
