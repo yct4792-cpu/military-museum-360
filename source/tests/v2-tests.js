@@ -332,6 +332,7 @@ const go = async (w, h) => { w.location.hash = h; await sleep(15); };
   rec('pwa', 'Every core offline file exists', core.every(f => f === './' || fs.existsSync(path.join(V2, f))), core.length + ' files');
   const html = fs.readFileSync(path.join(V2, 'index.html'), 'utf8');
   const refs = [...html.matchAll(/(?:src|href)="([^"#:]+)"/g)].map(m => m[1]).filter(f => !/^https?/.test(f));
+  rec('files', 'Hidden elements stay hidden even when a class sets display (found in the live check)', /\[hidden\]\s*\{\s*display:\s*none\s*!important/.test(fs.readFileSync(path.join(V2, 'v2.css'), 'utf8')));
   rec('files', 'Every file the page references exists', refs.every(f => fs.existsSync(path.join(V2, f))), refs.filter(f => !fs.existsSync(path.join(V2, f))).join(','));
   const exFiles = [...new Set(MM.EXHIBITS.map(e => e.file))];
   rec('files', 'Every exhibit 3D file exists', exFiles.every(f => fs.existsSync(path.join(V2, 'js', f))), exFiles.length + ' files');
