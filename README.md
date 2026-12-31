@@ -1,6 +1,6 @@
 # 军事博物馆 360 · Military Museum 360
 
-> **Branch `v2-immersive-museum`:** this branch adds **V2, a walkable international history and engineering museum**, in the `/v2/` folder. The V1 app at the repository root is unchanged. V2 is a preview until it is merged; nothing on this branch changes the live site on `main`. See [V2 at a glance](#v2-at-a-glance), DEPLOYMENT.md (preview, release and rollback), QA_REPORT.md, CONTENT_AUDIT.md, ASSET_LICENSES.md, MIGRATION.md and CHANGELOG.md.
+> **Branch `v2-immersive-museum`:** this branch adds **V2, a walkable international history and engineering museum**, in the `/v2/` folder. The V1 app at the repository root is unchanged. Since 31 Dec 2026 V2 is also merged into `main` and served under `/v2/` of the same site, with V1 still at the root. See [V2 at a glance](#v2-at-a-glance), DEPLOYMENT.md (preview, release and rollback), QA_REPORT.md, CONTENT_AUDIT.md, ASSET_LICENSES.md, MIGRATION.md and CHANGELOG.md.
 
 ## V2 at a glance
 - **Walkable 3D museum (three.js):** 12 connected galleries on a 4 × 3 floor plan: 01 entrance atrium, 02 aviation history, 03 maritime heritage, 04 humanitarian transportation, 05 space and Earth science, 06 civilian engineering laboratory, 07 historical photography archive, 08 international history, 09 humanitarian and rescue pavilion, 10 peace and remembrance, 11 junior discovery lab, 12 visitor achievement hall. All 129 exhibits are on show (glass showcases plus framed wall panels), each one clickable.
