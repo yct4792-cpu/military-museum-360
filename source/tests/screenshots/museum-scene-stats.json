@@ -1,0 +1,11 @@
+{
+ "quality": "high",
+ "meshes": 2031,
+ "triangles": 37380,
+ "colliders": 152,
+ "clickables": 146,
+ "note": "counts after building all 12 galleries at high quality; the walker only draws the current gallery and its neighbours",
+ "shots": [
+  "museum-08-history-480x320.png"
+ ]
+}

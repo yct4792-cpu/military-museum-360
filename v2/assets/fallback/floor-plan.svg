@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 218" font-family="sans-serif" font-size="10" text-anchor="middle"><title>Military Museum 360 V2 floor plan</title>
+<g fill="#fff" stroke="#202C36" stroke-width="2">
+<rect x="4" y="144" width="74" height="64" rx="6"/><rect x="84" y="144" width="74" height="64" rx="6" fill="#C8A66A"/><rect x="164" y="144" width="74" height="64" rx="6"/><rect x="244" y="144" width="74" height="64" rx="6"/>
+<rect x="4" y="74" width="74" height="64" rx="6"/><rect x="84" y="74" width="74" height="64" rx="6"/><rect x="164" y="74" width="74" height="64" rx="6"/><rect x="244" y="74" width="74" height="64" rx="6"/>
+<rect x="4" y="4" width="74" height="64" rx="6"/><rect x="84" y="4" width="74" height="64" rx="6"/><rect x="164" y="4" width="74" height="64" rx="6"/><rect x="244" y="4" width="74" height="64" rx="6"/></g>
+<g fill="#202C36"><text x="41" y="180">02 Aviation</text><text x="121" y="180">01 Atrium</text><text x="201" y="180">03 Maritime</text><text x="281" y="180">04 Transport</text>
+<text x="41" y="110">05 Space</text><text x="121" y="110">06 Eng. lab</text><text x="201" y="110">07 Archive</text><text x="281" y="110">08 History</text>
+<text x="41" y="40">09 Rescue</text><text x="121" y="40">10 Peace</text><text x="201" y="40">11 Junior</text><text x="281" y="40">12 Hall</text></g>
+<path d="M111 214h20" stroke="#2B998F" stroke-width="4"/></svg>

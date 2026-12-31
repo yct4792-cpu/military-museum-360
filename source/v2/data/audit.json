@@ -1,0 +1,23 @@
+{
+ "counts": {
+  "exhibits": 129,
+  "categories": 16,
+  "countries": 38,
+  "textOnlyCountries": 9,
+  "quizQuestions": 387,
+  "facts": 258,
+  "numbers": 442
+ },
+ "issues": [
+  [
+   "info",
+   "replenishment",
+   "general type, no single place"
+  ],
+  [
+   "info",
+   "naval-mine",
+   "general type, no single place"
+  ]
+ ]
+}

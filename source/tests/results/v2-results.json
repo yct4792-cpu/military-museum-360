@@ -1,0 +1,678 @@
+{
+ "ran": "2026-12-31T05:34:21.446Z",
+ "engine": "jsdom 24.1.3, node v22.24.0",
+ "results": [
+  {
+   "area": "boot",
+   "name": "App boots with no script errors",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "data",
+   "name": "129 exhibits",
+   "status": "PASS",
+   "detail": "129"
+  },
+  {
+   "area": "data",
+   "name": "16 categories, all used",
+   "status": "PASS",
+   "detail": "16"
+  },
+  {
+   "area": "data",
+   "name": "38 country records",
+   "status": "PASS",
+   "detail": "38"
+  },
+  {
+   "area": "data",
+   "name": "Totals are generated from data",
+   "status": "PASS",
+   "detail": "{\"exhibits\":129,\"categories\":16,\"countries\":38,\"galleries\":12,\"topics\":8,\"articles\":175,\"activities\":29}"
+  },
+  {
+   "area": "data",
+   "name": "Exhibit ids are unique",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "data",
+   "name": "Every user country is a country page or a declared text-only name",
+   "status": "PASS",
+   "detail": "9 text-only names"
+  },
+  {
+   "area": "data",
+   "name": "Every exhibit has 3 valid quiz questions",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "data",
+   "name": "Every exhibit is shown in exactly one gallery",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "data",
+   "name": "12 galleries on a connected 4×3 grid",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "i18n",
+   "name": "Exhibit text has Chinese and English",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "i18n",
+   "name": "Every interface string has Chinese and English (163)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "i18n",
+   "name": "Every dictionary key used in code exists",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "content",
+   "name": "Claims model covers every exhibit",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "content",
+   "name": "Verification counts available",
+   "status": "PASS",
+   "detail": "{\"verified\":16,\"estimate\":2,\"disputed\":0,\"illustrative\":129,\"pending\":811,\"removed\":0}"
+  },
+  {
+   "area": "content",
+   "name": "Every source record has URL, publisher, access date and status",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "content",
+   "name": "No claim is marked verified without a source",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "bugs",
+   "name": "B: no legacy appliance wording (\"电器\", \"Home Electrics\") anywhere in /v2/",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "bugs",
+   "name": "B: quiz is titled 军事历史知识挑战 / Military History Challenge",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "search",
+   "name": "Transport category has 10 entries",
+   "status": "PASS",
+   "detail": "10"
+  },
+  {
+   "area": "search",
+   "name": "A: \"a\" inside Transport stays in Transport",
+   "status": "PASS",
+   "detail": "10 results"
+  },
+  {
+   "area": "search",
+   "name": "A: Search all with \"a\" goes beyond the category",
+   "status": "PASS",
+   "detail": "129 results"
+  },
+  {
+   "area": "search",
+   "name": "Case-insensitive and punctuation-insensitive (C-130, c130, C 130)",
+   "status": "PASS",
+   "detail": "c-130,c-130,c-130"
+  },
+  {
+   "area": "search",
+   "name": "Chinese search (运输机) finds transport aircraft",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "search",
+   "name": "Alias search (Hercules, 大力神, Black Hawk)",
+   "status": "PASS",
+   "detail": "c-130,c-130"
+  },
+  {
+   "area": "search",
+   "name": "Country-name search (Malaysia / 马来西亚)",
+   "status": "PASS",
+   "detail": "35"
+  },
+  {
+   "area": "search",
+   "name": "Extra spaces are normalised",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "search",
+   "name": "A (UI): typing \"a\" on the Transport page shows ≤10 cards and an active-filter chip",
+   "status": "PASS",
+   "detail": "10 cards"
+  },
+  {
+   "area": "search",
+   "name": "A (UI): Search all toggle widens results",
+   "status": "PASS",
+   "detail": "129"
+  },
+  {
+   "area": "search",
+   "name": "A (UI): Clear filters link shown",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "search",
+   "name": "A (UI): Clear filters resets to all 129",
+   "status": "PASS",
+   "detail": "129"
+  },
+  {
+   "area": "search",
+   "name": "Empty result shows a helpful message",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "quiz",
+   "name": "D: shuffle is unbiased (6 orders, chi-square < 20.5, p>0.001)",
+   "status": "PASS",
+   "detail": "chi2=2.66 {\"102\":9982,\"120\":10132,\"201\":9917,\"210\":10023,\"021\":9971,\"012\":9975}"
+  },
+  {
+   "area": "quiz",
+   "name": "Challenge round has 10 questions",
+   "status": "PASS",
+   "detail": "10"
+  },
+  {
+   "area": "quiz",
+   "name": "D: an answer can be submitted only once",
+   "status": "PASS",
+   "detail": "1 saved"
+  },
+  {
+   "area": "quiz",
+   "name": "D: explanation shown after answering",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "quiz",
+   "name": "D: best score updates immediately on screen",
+   "status": "PASS",
+   "detail": "最高分Best: 4 / 10"
+  },
+  {
+   "area": "quiz",
+   "name": "D: wrong answers go to the mistakes list",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "quiz",
+   "name": "D: an unfinished round continues where it stopped",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "quiz",
+   "name": "D: review mistakes page lists the wrong answer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "area": "a11y",
+   "name": "F: media dialog opens with role=dialog and aria-modal",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "a11y",
+   "name": "F: focus moves into the dialog",
+   "status": "PASS",
+   "detail": "dlgClose"
+  },
+  {
+   "area": "media",
+   "name": "E: switching source aborts the earlier request",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "media",
+   "name": "E: only the newest request can fill the dialog (no stale result)",
+   "status": "PASS",
+   "detail": "图片来自 Wikimedia，版权见原页面Picture from Wikimedia; see the source "
+  },
+  {
+   "area": "media",
+   "name": "E: a broken picture is replaced by a message",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "media",
+   "name": "E: an empty or missing article shows \"no summary\" and a link",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "media",
+   "name": "E: a network error shows a retry button",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "media",
+   "name": "E: offline shows a message and makes no request",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "a11y",
+   "name": "F: Escape closes the dialog",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "media",
+   "name": "E: closing the dialog aborts its request",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "a11y",
+   "name": "F: focus returns to the button that opened the dialog",
+   "status": "PASS",
+   "detail": "media"
+  },
+  {
+   "area": "a11y",
+   "name": "F: Tab is trapped inside the dialog",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "a11y",
+   "name": "F: icon-only buttons have labels",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "a11y",
+   "name": "F: skip link and labelled main navigation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "a11y",
+   "name": "F: search box has a label",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "webgl",
+   "name": "G: jsdom reports no WebGL (test premise)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "webgl",
+   "name": "G: museum shows the 2D floor plan when WebGL is missing",
+   "status": "PASS",
+   "detail": "12 gallery links"
+  },
+  {
+   "area": "webgl",
+   "name": "G: 3D controls are disabled, not dead",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "webgl",
+   "name": "G: \"Try 3D again\" button is present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "webgl",
+   "name": "G: 2D tour moves between galleries (lab page shows its exhibits and experiences)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "webgl",
+   "name": "G: 3D exhibit falls back to a 2D step guide with working buttons",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "webgl",
+   "name": "G: 2D step guide Next works",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "i18n",
+   "name": "Switching language does not re-render the page (article, scroll, quiz state kept)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "i18n",
+   "name": "Language choice is saved",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "encyclopedia",
+   "name": "Three reading levels give different depth (explorer < student < encyclopedia)",
+   "status": "PASS",
+   "detail": "{\"explorer\":905,\"student\":2751,\"encyclopedia\":3817}"
+  },
+  {
+   "area": "encyclopedia",
+   "name": "Encyclopedia level shows verification statuses and sources",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "routes",
+   "name": "All 391 routes render with a heading and no undefined/NaN text",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "routes",
+   "name": "Unknown route shows a friendly page",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "routes",
+   "name": "No dead internal links on the main pages (130 checked)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "experiences",
+   "name": "Humanitarian mission rewards cooperation (best choices give full score)",
+   "status": "PASS",
+   "detail": "{\"score\":9,\"max\":9}"
+  },
+  {
+   "area": "experiences",
+   "name": "Junior mission \"Find the dates\" completes with all answers right",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "experiences",
+   "name": "Junior mission hint is shown",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "experiences",
+   "name": "Be the Curator saves title, order and captions",
+   "status": "PASS",
+   "detail": "{\"title\":\"My flight show\",\"theme\":\"aviation\",\"items\":[{\"id\":\"f-16\",\"cap\":\"\"},{\"id\":\"c-47\",\"cap\":\"First!\"}],\"t\":1798695261008}"
+  },
+  {
+   "area": "experiences",
+   "name": "Human scale gives a size ratio",
+   "status": "PASS",
+   "detail": "C-130 “大力神”运输机C-130 Hercules: 30 m — 大约是参照人身高的about 17.0× 倍the reference height"
+  },
+  {
+   "area": "experiences",
+   "name": "Human scale switches to imperial units",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "experiences",
+   "name": "Time machine changes period with the year",
+   "status": "PASS",
+   "detail": "冷战与太空时代Cold War and space age 1946–1991"
+  },
+  {
+   "area": "experiences",
+   "name": "Globe has an accessible country list and a border caveat (2D map in jsdom)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "experiences",
+   "name": "Globe country info opens",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "experiences",
+   "name": "Archive drawer opens and items are labelled record or illustration",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "experiences",
+   "name": "Archive book turns pages",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "lab",
+   "name": "lab-plane: glide distance = h × L/D (1.6 m × 5 = 8 m)",
+   "status": "PASS",
+   "detail": "{\"d\":8}"
+  },
+  {
+   "area": "lab",
+   "name": "lab-wing: lift at sea level = ½ρv²SC (ρ=1.225)",
+   "status": "PASS",
+   "detail": "{\"rho\":1.225,\"L\":602929.6875,\"m\":61.46072247706422}"
+  },
+  {
+   "area": "lab",
+   "name": "lab-float: pine 600 in fresh water floats 60% under",
+   "status": "PASS",
+   "detail": "{\"f\":0.6}"
+  },
+  {
+   "area": "lab",
+   "name": "lab-orbit: 400 km orbit: v ≈ 7.67 km/s, T ≈ 92.6 min",
+   "status": "PASS",
+   "detail": "{\"v\":7672.594396313682,\"T\":92.41430281468871}"
+  },
+  {
+   "area": "lab",
+   "name": "lab-eo: swath = 2h·tan(θ/2) (693 km, 20° → 244 km)",
+   "status": "PASS",
+   "detail": "{\"s\":244.38919526193246}"
+  },
+  {
+   "area": "lab",
+   "name": "Every slider in all 10 demos changes the result",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "lab",
+   "name": "10 civilian science demos",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "passport",
+   "name": "V1 progress (language, best score) migrates to V2",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "passport",
+   "name": "Import rejects files from other apps or bad shapes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "passport",
+   "name": "Import of invalid JSON changes nothing",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "passport",
+   "name": "Reset clears progress",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "passport",
+   "name": "Export then import restores progress",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "area": "passport",
+   "name": "Stats: completion, articles, accuracy, learning time",
+   "status": "PASS",
+   "detail": "{\"galleries\":12,\"articles\":175,\"done\":16,\"accuracy\":80,\"answered\":5,\"minutes\":0,\"completion\":89,\"badges\":7}"
+  },
+  {
+   "area": "passport",
+   "name": "Badges are awarded from real progress",
+   "status": "PASS",
+   "detail": "firstSteps,reader,scholar,explorer,grandTour,scientist,curator"
+  },
+  {
+   "area": "passport",
+   "name": "My Museum says progress is local only, with no cloud sync",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "passport",
+   "name": "Reset asks for confirmation first",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "passport",
+   "name": "Cancelling the reset keeps progress",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "passport",
+   "name": "No personal data fields (name, email, age, school) are stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "museum",
+   "name": "12 galleries built with showcases and clickable exhibits",
+   "status": "PASS",
+   "detail": "146 clickables, 2031 meshes, 37380 triangles"
+  },
+  {
+   "area": "museum",
+   "name": "Every exhibit can be clicked somewhere in the 3D museum",
+   "status": "PASS",
+   "detail": "0 not in a showcase: "
+  },
+  {
+   "area": "museum",
+   "name": "Walkable: every gallery can be reached on foot from the entrance (collision radius 0.35 m)",
+   "status": "PASS",
+   "detail": "all 12 reached"
+  },
+  {
+   "area": "museum",
+   "name": "Atrium start point is not inside a wall or case",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "museum",
+   "name": "Visitors cannot walk through outer walls",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "pwa",
+   "name": "V2 cache names do not start with \"mm360-\" (V1 deletes those)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "pwa",
+   "name": "Manifest scope and start are the /v2/ folder",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "pwa",
+   "name": "Every core offline file exists",
+   "status": "PASS",
+   "detail": "20 files"
+  },
+  {
+   "area": "files",
+   "name": "Every file the page references exists",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "files",
+   "name": "Every exhibit 3D file exists",
+   "status": "PASS",
+   "detail": "11 files"
+  },
+  {
+   "area": "files",
+   "name": "Every exhibit thumbnail exists",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "files",
+   "name": "No hotlinked images or scripts in page or styles",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "files",
+   "name": "V1 production files untouched (root index.html still V1)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "area": "boot",
+   "name": "No script errors during the whole run",
+   "status": "PASS",
+   "detail": ""
+  }
+ ]
+}
