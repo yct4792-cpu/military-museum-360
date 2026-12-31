@@ -1,14 +1,15 @@
 # QA report — Military Museum 360 V2 (release candidate)
 
-Date: 31 December 2026. Build `6bc688d5`. Branch `v2-immersive-museum`. Statuses are **PASS**, **FAIL**, **BLOCKED** (could not be run in this environment) and **NOT TESTED**. Nothing below is reported as passed unless it was executed.
+Date: 31 December 2026. Build `8e262a07`. Branch `v2-immersive-museum`. Statuses are **PASS**, **FAIL**, **BLOCKED** (could not be run in this environment) and **NOT TESTED**. Nothing below is reported as passed unless it was executed.
 
 ## Summary
 | | Result |
 |---|---|
-| Automated tests (jsdom, run on the built `/v2/` folder) | **112 PASS, 0 FAIL** of 112 |
+| Automated tests (jsdom, run on the built `/v2/` folder) | **114 PASS, 0 FAIL** of 114 |
 | Gallery previews (software renderer, real scene graph) | 12 gallery views + overview + 4 portrait views produced, see `source/tests/screenshots/` |
-| Real browsers and devices | **BLOCKED**: no browser binaries can be installed here (Playwright downloads are disabled), and the available cloud browser has no WebGL and cannot open the branch, because `/v2/` is not deployed |
-| Production (V1 on `main`) | Unchanged: `main` is still `43691cc` on GitHub after the push |
+| Live site (after you chose to put V2 online) | Opened `/v2/` in a cloud Chrome browser without WebGL at 1440×813 and 500×900: 2D museum fallback, encyclopedia category filter (10 / 129), science lab and the update notice worked. Two defects found there and fixed: hidden dialog and toast showing as empty boxes, and boxed-in labels in the lab and figure cards. 3D was not seen, because that browser has no WebGL |
+| Real phones, Safari, Firefox, 3D | **BLOCKED**: no device, no Safari or Firefox, no WebGL browser here |
+| V1 at the site root | Files unchanged; V2 merged into `main` on 31 Dec 2026 at your request, under `/v2/` only |
 
 Test engine: jsdom 24.1.3, node v22.24.0. Run: `node source/tests/v2-tests.js`. Raw results: `source/tests/results/v2-results.json`.
 
@@ -58,7 +59,7 @@ Test engine: jsdom 24.1.3, node v22.24.0. Run: `node source/tests/v2-tests.js`. 
 | PASS | search | A (UI): Clear filters link shown |  |
 | PASS | search | A (UI): Clear filters resets to all 129 | 129 |
 | PASS | search | Empty result shows a helpful message |  |
-| PASS | quiz | D: shuffle is unbiased (6 orders, chi-square < 20.5, p>0.001) | chi2=2.66 {"102":9982,"120":10132,"201":9917,"210":10023,"021":9971,"012":9975} |
+| PASS | quiz | D: shuffle is unbiased (6 orders, chi-square < 20.5, p>0.001) | chi2=3.72 {"102":10025,"120":10124,"201":10057,"210":9889,"012":9976,"021":9929} |
 | PASS | quiz | Challenge round has 10 questions | 10 |
 | PASS | quiz | D: an answer can be submitted only once | 1 saved |
 | PASS | quiz | D: explanation shown after answering |  |
@@ -131,7 +132,9 @@ Test engine: jsdom 24.1.3, node v22.24.0. Run: `node source/tests/v2-tests.js`. 
 | PASS | museum | Visitors cannot walk through outer walls |  |
 | PASS | pwa | V2 cache names do not start with "mm360-" (V1 deletes those) |  |
 | PASS | pwa | Manifest scope and start are the /v2/ folder |  |
-| PASS | pwa | Every core offline file exists | 20 files |
+| PASS | pwa | Every core offline file exists | 32 files |
+| PASS | pwa | Page CSS and scripts carry a content version, and the worker refreshes from the network on install |  |
+| PASS | files | Hidden elements stay hidden even when a class sets display (found in the live check) |  |
 | PASS | files | Every file the page references exists |  |
 | PASS | files | Every exhibit 3D file exists | 11 files |
 | PASS | files | Every exhibit thumbnail exists |  |
@@ -171,7 +174,7 @@ Graphics modes: Low (pixel ratio 0.75, no shadows, 6 cases per gallery), Medium 
 ## Screenshots
 Software previews of the real museum scene (`node source/tools/soft_museum.js`): flat colours, no shadows or reflections, sign text not drawn. They check layout, scale, doorways and that exhibits are on show; they are **not** pictures of the final WebGL look.
 - `museum-01-atrium` … `museum-12-hall` at 480×320, `museum-overview` (roofs lifted), and portrait 390×640 views of the atrium, aviation, lab and peace galleries.
-- No screenshots of the 2D pages exist, because no browser could open the build.
+- Live-site screenshots of the 2D pages were taken in the cloud browser during the check (not stored in the repository).
 
 ## Manual checks still needed before release
 1. Deploy `/v2/` as a preview (see DEPLOYMENT.md) and open it on an iPhone, an Android phone and a computer.

@@ -130,8 +130,8 @@ summary { padding: 12px 14px; cursor: pointer; font-weight: 600; min-height: 48p
 .steps li { margin: 4px 0; }
 .figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
 .fig { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; }
-.fig span { font-size: .8em; color: var(--muted); }
-.fig b { font-size: 1.3em; color: var(--slate); }
+.fig > span { font-size: .8em; color: var(--muted); }
+.fig > b { font-size: 1.3em; color: var(--slate); }
 .src { color: var(--muted); font-size: .75em; }
 .clist { display: flex; flex-wrap: wrap; gap: 6px; }
 .clist a { padding: 8px 12px; background: #fff; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--slate); min-height: 40px; }
@@ -244,9 +244,9 @@ canvas { max-width: 100%; height: auto; }
 .clist2 { list-style: none; padding: 0; margin: 6px 0; max-height: 220px; overflow: auto; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
 .clist2 button { width: 100%; text-align: left; border: 0; background: none; padding: 10px 12px; min-height: 44px; font: inherit; cursor: pointer; border-bottom: 1px solid #eee; }
 .labout { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
-.labout span { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; min-width: 130px; }
-.labout small { color: var(--muted); }
-.labout b { font-size: 1.15em; color: var(--slate); }
+.labout > span { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; min-width: 130px; }
+.labout > span > small { color: var(--muted); }
+.labout > span > b { font-size: 1.15em; color: var(--slate); }
 .sliders label { background: #fff; border-radius: 12px; padding: 8px 12px; border: 1px solid var(--line); }
 .sliders output { font-weight: 700; color: var(--teal); }
 .formula code { background: #fff; padding: 6px 10px; border-radius: 8px; display: inline-block; font-size: .95em; white-space: normal; }
